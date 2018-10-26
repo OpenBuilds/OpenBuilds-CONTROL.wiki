@@ -10,5 +10,13 @@ Instructions below are provided as-is and expects the user to be fluent in Linux
 7.  Run the Build: ```./node_modules/.bin/build --armv7l --linux tar.gz``` (Wait a couple minutes)
 ![https://github.com/OpenBuilds/SW-Machine-Drivers/raw/master/docs/pi-build.png](https://github.com/OpenBuilds/SW-Machine-Drivers/raw/master/docs/pi-build.png)
 8.  Check the SW-Machine-Drivers/dist directory, you'll find a ```OpenBuildsMachineDriver-1.0.??-armv7l.tar.xz``` file. This is your installer - extract it to wherever you want to run OpenBuilds Driver from.   For arguments sake lets say you extracted it to the Desktop of the Pi. You should end up with something like this: 
+![https://raw.githubusercontent.com/OpenBuilds/SW-Machine-Drivers/master/docs/pi-extracted.png](https://raw.githubusercontent.com/OpenBuilds/SW-Machine-Drivers/master/docs/pi-extracted.png)
 
+9.  Doubleclick the executable 'openbuildsmachinedriver'.  Choose Execute (Fun tip, if you are debugging, Execute in Terminal gives you a little extra logging to help)
+![https://raw.githubusercontent.com/OpenBuilds/SW-Machine-Drivers/master/docs/pi-executed.png](https://raw.githubusercontent.com/OpenBuilds/SW-Machine-Drivers/master/docs/pi-executed.png)
 
+10.  The OpenBuilds Machine Driver will start running in the Taskbar (Top right)
+![https://raw.githubusercontent.com/OpenBuilds/SW-Machine-Drivers/master/docs/pi-appbar.png](https://raw.githubusercontent.com/OpenBuilds/SW-Machine-Drivers/master/docs/pi-appbar.png)
+
+11.  Click the Icon in the Taskbar to bring up the UI: 
+![https://raw.githubusercontent.com/OpenBuilds/SW-Machine-Drivers/master/docs/pi-running.png](https://raw.githubusercontent.com/OpenBuilds/SW-Machine-Drivers/master/docs/pi-running.png)
