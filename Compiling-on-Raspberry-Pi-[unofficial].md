@@ -7,4 +7,4 @@ Instructions below are provided as-is and expects the user to be fluent in Linux
 4.  Clone this repo: ```cd ~/Desktop ; git clone https://github.com/OpenBuilds/SW-Machine-Drivers.git```
 5.  Change into the directory: ```cd SW-Machine-Drivers```
 6.  Install the prerequisites ```npm install```
-7.  Run the Build: ```sudo ./node_modules/.bin/build --linux --armv7l tar.gz```
+7.  Run the Build: ```./node_modules/.bin/build --linux --armv7l tar.gz```
