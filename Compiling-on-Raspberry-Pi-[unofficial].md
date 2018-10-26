@@ -16,4 +16,4 @@ ln -s `which desktop-file-validate` ~/.cache/electron-builder/appimage/appimage-
 5.  Clone this repo: ```cd ~/Desktop ; git clone https://github.com/OpenBuilds/SW-Machine-Drivers.git```
 6.  Change into the directory: ```cd SW-Machine-Drivers```
 7.  Install the prerequisites ```npm install```
-8.  Run the Build: ```./node_modules/.bin/build --linux --armv7l tar.gz```
+8.  Run the Build: ```./node_modules/.bin/build --armv7l --linux tar.gz```
