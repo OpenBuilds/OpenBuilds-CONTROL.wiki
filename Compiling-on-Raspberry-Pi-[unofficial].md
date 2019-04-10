@@ -5,8 +5,8 @@ Instructions below are provided as-is and expects the user to be fluent in Linux
 2.  Install NodeJS 8.x (Must be 8, dont use 10 or something)  ```curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -```  then run ```sudo apt-get install -y nodejs```
 3.  Install git: ```sudo apt-get install git```
 4.  Enable WebGL (Instructions courtesy of @sharmstr)
-    1 In a terminal/console: sudo raspi-config Under "7 Advanced Options" / "A7 GL Driver" pick "G2 GL (Fake KMS)"
-    2 On the Desktop: Preferences / Add Remove Software search for "Chrome" and pick "WebDriver driver for the Chromium Browser", click "OK"
+    1. In a terminal/console: sudo raspi-config Under "7 Advanced Options" / "A7 GL Driver" pick "G2 GL (Fake KMS)"
+    2. On the Desktop: Preferences / Add Remove Software search for "Chrome" and pick "WebDriver driver for the Chromium Browser", click "OK"
 5.  Clone this repo: ```cd ~/Desktop ; git clone https://github.com/OpenBuilds/SW-Machine-Drivers.git```
 6.  Change into the directory: ```cd SW-Machine-Drivers```
 7.  Install the prerequisites ```npm install```
