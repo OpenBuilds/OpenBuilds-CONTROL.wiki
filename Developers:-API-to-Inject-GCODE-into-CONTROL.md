@@ -2,7 +2,9 @@
 
 This API allows other CAM/PostProcessor/GCODE Generators to inject GCODE into OpenBuilds CONTROL in the same way that OpenBuilds CAM's "Send to OpenBuilds CONTROL" button does:
 
-# Example code (Generated using POSTMAN https://www.getpostman.com/ )
+# Example code 
+
+(Generated using POSTMAN https://www.getpostman.com/ )
 
 ## Ruby
 ```
