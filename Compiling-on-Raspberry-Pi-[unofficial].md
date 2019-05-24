@@ -16,10 +16,12 @@ add `deb http://ftp.de.debian.org/debian sid main` to `/etc/apt/sources.list`
 `apt-get update && apt-get upgrade libc6` (This will take a while)
 
 ### 4.  Install NodeJS, Git and the WebGL Driver for Chromium
-```curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
+```
+curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
 sudo apt-get install -y nodejs
 sudo apt-get install -y git
-sudo apt-get install -y chromium-chromedriver```
+sudo apt-get install -y chromium-chromedriver
+```
 
 ### 5.  Enable The A7 GL (Fake KMS) Driver to support WebGL
 `sudo raspi-config` -> Under "7 Advanced Options" -> Select "A7 GL Driver" pick "G2 GL (Fake KMS)"
