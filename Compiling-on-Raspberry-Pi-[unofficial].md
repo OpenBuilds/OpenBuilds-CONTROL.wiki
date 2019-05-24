@@ -28,9 +28,13 @@ sudo apt-get install -y chromium-chromedriver
 
 ### 6.  Clone and Build OpenBuilds CONTROL
 `cd ~/Desktop ; git clone https://github.com/OpenBuilds/OpenBuilds-CONTROL.git` (This will take a while)
+
 `cd ~/Desktop/OpenBuilds-CONTROL`
+
 `npm install --verbose (This will take a while)`
+
 `./node_modules/.bin/build --armv7l --linux tar.xz` (This will take a while)
+
 
 ### 7.  Run the application
 
