@@ -31,7 +31,7 @@ sudo apt-get install -y chromium-chromedriver
 
 `cd ~/Desktop/OpenBuilds-CONTROL`
 
-`npm install --verbose (This will take a while)`
+`npm install --verbose` (This will take a while)
 
 `./node_modules/.bin/build --armv7l --linux tar.xz` (This will take a while)
 
