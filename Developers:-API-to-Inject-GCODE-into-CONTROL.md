@@ -71,34 +71,30 @@ end
 
 ## Javascript/Jquery 
 ```
-var form = new FormData();
-form.append("file", "/C:/Users/User/Desktop/edited-gcode.gcode");
-
-var settings = {
-  "async": true,
-  "crossDomain": true,
-  "url": "https://mymachine.openbuilds.com:3001/upload",
-  "method": "POST",
-  "headers": {
-    "User-Agent": "PostmanRuntime/7.13.0",
-    "Accept": "*/*",
-    "Cache-Control": "no-cache",
-    "Postman-Token": "9cd91cbf-4d85-4e0f-ad35-6cef45453e71,94d83ff7-cd3d-45bb-b176-2683ed2c2d8f",
-    "Host": "mymachine.openbuilds.com:3001",
-    "accept-encoding": "gzip, deflate",
-    "content-length": "359",
-    "Connection": "keep-alive",
-    "cache-control": "no-cache"
-  },
-  "processData": false,
-  "contentType": false,
-  "mimeType": "multipart/form-data",
-  "data": form
-}
-
-$.ajax(settings).done(function (response) {
-  console.log(response);
+function sendGcodeToMyMachine(gcode) {
+  var textToWrite = gcode;
+  var blob = new Blob([textToWrite], {
+    type: "text/plain"
+  });
+  console.log("Sending ", blob, " to https://mymachine.openbuilds.com:3001/")
+  var url = "https://mymachine.openbuilds.com:3001/upload"
+  var fd = new FormData();
+  var time = new Date();
+  var string = "filename.gcode"
+  console.log(string)
+  fd.append('data', blob, string);
+  $.ajax({
+    type: 'POST',
+    url: url,
+    data: fd,
+    processData: false,
+    contentType: false
+  }).done(function(data) {
+    // console.log(data);
+    console.log('GCODE Successfully sent to OpenBuilds CONTROL! Continue from the OpenBuilds CONTROL window);
+    
 });
+}
 ```
 
 ## GOLang
