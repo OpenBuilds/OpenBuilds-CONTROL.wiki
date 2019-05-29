@@ -4,7 +4,7 @@ This API allows other CAM/PostProcessor/GCODE Generators to inject GCODE into Op
 
 # Example code 
 
-## Python 3
+## Python 3 (as used in the Fusion360 Add In by Peter vd Walt)
 
 ```
     import requests
@@ -30,14 +30,15 @@ This API allows other CAM/PostProcessor/GCODE Generators to inject GCODE into Op
 
 (Generated using POSTMAN https://www.getpostman.com/ )
 
-## Ruby
+## Ruby (as used in the SketchuCAM plugin by @swarfer)
 ```
 require 'uri'
 require 'net/http'
 
-url = URI("https://mymachine.openbuilds.com:3001/upload")
+url = URI("http://#{server}:3000/upload")
 
-http = Net::HTTP.new(url.host, url.port)
+filename = 'edited-gcode.gcode'   #obviously this must exist
+data = File.read(filename)
 
 request = Net::HTTP::Post.new(url)
 request["User-Agent"] = 'PostmanRuntime/7.13.0'
@@ -47,13 +48,24 @@ request["Postman-Token"] = '9cd91cbf-4d85-4e0f-ad35-6cef45453e71,1c053219-f3ad-4
 request["Host"] = 'mymachine.openbuilds.com:3001'
 request["accept-encoding"] = 'gzip, deflate'
 request["content-type"] = 'multipart/form-data; boundary=----WebKitFormBoundary7MA4YWxkTrZu0gW'
-request["content-length"] = '359'
 request["Connection"] = 'keep-alive'
 request["cache-control"] = 'no-cache'
-request.body = "------WebKitFormBoundary7MA4YWxkTrZu0gW\r\nContent-Disposition: form-data; name=\"file\"; filename=\"edited-gcode.gcode\"\r\nContent-Type: false\r\n\r\n\r\n------WebKitFormBoundary7MA4YWxkTrZu0gW--"
+# important to add the actual file data to the body!
+request.body = "------WebKitFormBoundary7MA4YWxkTrZu0gW\r\nContent-Disposition: form-data; name=\"file\"; filename=\"edited-gcode.gcode\"\r\nContent-Type: false\r\n\r\n#{data}\r\n\r\n------WebKitFormBoundary7MA4YWxkTrZu0gW--"
+#now update the body length
+request["content-length"] = request.body.length
 
-response = http.request(request)
-puts response.read_body
+#by doing it this way I can set use_ssl to true, otherwise we must use http not https
+# I do get ssl cert errors when sending to a remote machine
+response = Net::HTTP.start(url.hostname, url.port, use_ssl: false) do |http|
+  res = http.request(request)
+  case res
+     when Net::HTTPSuccess then
+       puts 'success'
+     else
+       puts 'failed'
+   end
+end
 ```
 
 
