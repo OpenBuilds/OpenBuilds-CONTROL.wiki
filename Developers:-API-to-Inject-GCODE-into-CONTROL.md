@@ -4,7 +4,7 @@ This API allows other CAM/PostProcessor/GCODE Generators to inject GCODE into Op
 
 # Example code 
 
-## Python 3 (as used in the Fusion360 Add In by Peter vd Walt)
+## Python 3 (as used in the Fusion360 Add In)
 
 ```
     import requests
@@ -69,7 +69,7 @@ end
 ```
 
 
-## Javascript/Jquery 
+## Javascript/Jquery (As used in OpenBuilds CAM)
 ```
 function sendGcodeToMyMachine(gcode) {
   var textToWrite = gcode;
