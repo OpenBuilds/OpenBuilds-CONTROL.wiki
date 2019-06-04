@@ -14,6 +14,7 @@ sudo apt-get upgrade
 ### 3.  Make sure you have a newer version of libc6 installed, libc6 2.27 is needed.
   
 NO WORKING SOLUTION AT THIS TIME, WAIT FOR NEXT VERSION OF RASBIAN (BUSTER) 
+DISCUSSION AT https://github.com/OpenBuilds/OpenBuilds-CONTROL/issues/86
 
 ### 4.  Install NodeJS, Git and the WebGL Driver for Chromium
 ```
