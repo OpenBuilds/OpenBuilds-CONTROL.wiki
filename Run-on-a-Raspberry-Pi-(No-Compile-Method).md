@@ -3,7 +3,7 @@ Instructions below are provided as-is and expects the user to be fluent in Linux
 
 ### 1.  Install Raspbian 
 
-(last tested on 2019-04-08-raspbian-stretch.zip) on a new SD card (With Desktop). Boot it up, and get to a terminal.  Use the GUI mode though (Either monitor on HDMI, or via XRDP/VNC (https://openhardwarecoza.wordpress.com/2018/08/25/raspberry-pi-headless-remote-desktop/)) - as this application needs a GUI to run. 
+(last tested on 2019-07-10-raspbian-buster.zip) on a new SD card (With Desktop). Boot it up, and get to a terminal.  Use the GUI mode though (Either monitor on HDMI, or via XRDP/VNC (https://openhardwarecoza.wordpress.com/2018/08/25/raspberry-pi-headless-remote-desktop/)) - as this application needs a GUI to run. 
 
 ### 2.  Update all your Pi Packages:
 ```
