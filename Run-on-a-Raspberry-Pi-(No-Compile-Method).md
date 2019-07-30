@@ -1,5 +1,6 @@
 Instructions below are provided as-is and expects the user to be fluent in Linux, Electron, NodeJS and Git commands.  No support or assistance will be provided, this instructions is for those who want to venture where there is no support.   You are on your own! (: Have fun! 
 
+![Screenshot of OpenBuilds CONTROL on Raspberry Pi3 running Rasbian Buster](https://i.ibb.co/hmW4ZTJ/rpi3.png)
 
 ### 1.  Install Raspbian 
 
