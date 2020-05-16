@@ -25,12 +25,14 @@ sudo apt-get install -y chromium-chromedriver
 ### 4.  Enable The A7 GL (Fake KMS) Driver to support WebGL
 `sudo raspi-config` -> Under "7 Advanced Options" -> Select "A7 GL Driver" pick "G2 GL (Fake KMS)"
 
-### 5.  Clone and Install OpenBuilds CONTROL and Dependencies
+### 5.  Clone OpenBuilds CONTROL
 `cd ~/Desktop ; git clone https://github.com/OpenBuilds/OpenBuilds-CONTROL.git`
 
+### 6. Install and rebuild dependencies
 `cd ~/Desktop/OpenBuilds-CONTROL ; npm install`  (This will take a while)
+`npm rebuild`
 
-### 6.  Run OpenBuildsCONTROL
+### 7.  Run OpenBuildsCONTROL
 `cd ~/Desktop/OpenBuilds-CONTROL ; node index.js`
 
 
