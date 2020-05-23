@@ -30,6 +30,7 @@ sudo apt-get install -y chromium-chromedriver
 
 ### 6. Install and rebuild dependencies
 `cd ~/Desktop/OpenBuilds-CONTROL ; npm install`  (This will take a while)
+
 `npm rebuild`
 
 ### 7.  Run OpenBuildsCONTROL
