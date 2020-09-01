@@ -14,5 +14,5 @@ Run sudo raspi-config -> 7. Advanced Options -> A8 GL Driver -> Enable "G2 GL (F
 
 ![](https://i.ibb.co/Tc0nT6n/menus.png)
 
-_Tested on Sept 1st, 2020 against a clean install of RaspiOS 2020-08-20-raspios-buster-armhf.img_
-_Special thanks to [theshort](https://openbuilds.com/members/theshort.60920/) for contributing toward Raspberry Pi support for CONTROL_
+* _Tested on Sept 1st, 2020 against a clean install of RaspiOS 2020-08-20-raspios-buster-armhf.img_
+* _Special thanks to [theshort](https://openbuilds.com/members/theshort.60920/) for contributing toward Raspberry Pi support for CONTROL_
