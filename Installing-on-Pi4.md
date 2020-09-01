@@ -1,5 +1,6 @@
 1) Enable the GL Driver
-sudo raspi-config -> 7. Advanced Options -> A8 GL Driver -> Enable "G2 GL (Fake KMS) OpenGL desktop driver with fake KMS"
+
+Run sudo raspi-config -> 7. Advanced Options -> A8 GL Driver -> Enable "G2 GL (Fake KMS) OpenGL desktop driver with fake KMS"
 
 ![](https://i.ibb.co/fYtvFr7/1-webgl-kms.png)
 
