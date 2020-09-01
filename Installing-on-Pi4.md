@@ -1,7 +1,7 @@
 1) Enable the GL Driver
-sudo raspi-config -> Advanced -> GL Driver -> Enable "G2 GL (Fake KMS)" 
+sudo raspi-config -> 7. Advanced Options -> A8 GL Driver -> Enable "G2 GL (Fake KMS) OpenGL desktop driver with fake KMS"
 
-![](https://i.ibb.co/VNRZZHd/1-webgl-kms.png)
+![](https://i.ibb.co/fYtvFr7/1-webgl-kms.png)
 
 2) Run the following command in a terminal session on your Pi: (automated install script)
 
