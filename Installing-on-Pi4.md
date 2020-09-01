@@ -8,4 +8,8 @@ sudo raspi-config -> Advanced -> GL Driver -> Enable "G2 GL (Fake KMS)"
 
 ![](https://i.ibb.co/728YCjh/complete.png)
 
+3) Launch CONTROL from the menu or desktop shortcuts:
+
+![](https://i.ibb.co/Tc0nT6n/menus.png)
+
 _Tested on Sept 1st, 2020 against a clean install of RaspiOS 2020-08-20-raspios-buster-armhf.img_
