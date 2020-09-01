@@ -7,7 +7,7 @@ sudo raspi-config -> Advanced -> GL Driver -> Enable "G2 GL (Fake KMS)"
 
 ```curl -sL https://raw.githubusercontent.com/OpenBuilds/OpenBuilds-CONTROL/master/pi-install.sh | bash -```
 
-![](https://i.ibb.co/728YCjh/complete.png)
+![](https://i.ibb.co/FnwvW5N/complete.png)
 
 3) Launch CONTROL from the menu or desktop shortcuts:
 
