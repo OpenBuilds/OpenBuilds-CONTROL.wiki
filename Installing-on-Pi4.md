@@ -1,4 +1,4 @@
-## note:  no technical support is offered for Pi installs. These instructions are provided so knowledgeable linux users can install CONTROL if they so wish, knowing that it is unsupported, not recommended, and you will have to resolve any issues with the installation yourself. Officially CONTROL only runs on Windows, Mac and x86 Linux ##
+#### note:  no technical support is offered for Pi installs. These instructions are provided so knowledgeable linux users can install CONTROL if they so wish, knowing that it is unsupported, not recommended, and you will have to resolve any issues with the installation yourself. Officially CONTROL only runs on Windows, Mac and x86 Linux ####
 
 1) Enable the GL Driver
 
